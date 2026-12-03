@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.119.0",
+    "@supabase/supabase-js": "^2.120.0",
     "astronomy-engine": "^2.1.19",
     "canvas-confetti": "^1.9.4",
     "lucide-react": "^1.48.0",
